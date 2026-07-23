@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+frontend/.env
+
+# Docker volumes / data
+qdrant_storage/
+pgdata/
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Alembic
+backend/alembic/versions/__pycache__/
